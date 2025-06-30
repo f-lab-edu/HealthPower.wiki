@@ -7,3 +7,5 @@ id 2025-04-08T18:30:10.096+09:00 ERROR 17492 --- [HealthPower] [nio-8080-exec-2]
 java.lang.IllegalArgumentException: Name for argument of type [java.lang.Long] not specified, and parameter name information not available via reflection. Ensure that the compiler uses the '-parameters' flag.
 
 3. login 시 jti 설정 부분에서 에러
+
+4. 자동배 포 시 22포트 연결 문제 및 pipe 문제
